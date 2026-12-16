@@ -26,7 +26,7 @@ clean-targets:         # directories to be removed by `dbt clean`
 # Full documentation: https://docs.getdbt.com/docs/configuring-models
 models:
   sales_government_data_product:
-  +database: ESEOTRES_PHARMA
+    +database: ESEOTRES_PHARMA
     raw:
       imss_b:
         +materialized: table

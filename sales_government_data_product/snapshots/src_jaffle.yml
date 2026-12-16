@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: jaffle_shop
+    database: RAW
+    schema: JAFFLE_SHOP
+    description: "To create a snapshot table"
+    tables:
+      - name: orders
+      

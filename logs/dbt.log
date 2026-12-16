@@ -70,3 +70,19 @@
 [0m16:37:29.961555 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c692c40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c785c70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c40f680>]}
 [0m16:37:29.962224 [debug] [MainThread]: Flushing usage events
 [0m16:37:30.617689 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:13:50.704807 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108a78ec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109e2f750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109e2f110>]}
+
+
+============================== 23:13:50.707531 | 7c3637ff-daba-4e7a-90f3-220c9ff352cc ==============================
+[0m23:13:50.707531 [info ] [MainThread]: Running with dbt=1.12.0
+[0m23:13:50.707813 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'use_experimental_parser': 'False', 'profiles_dir': '/Users/armjorge/.dbt', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'maximum_seed_size_mib': '1', 'log_format': 'default', 'log_path': 'logs', 'use_colors': 'True', 'quiet': 'False', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'version_check': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt snapshot', 'warn_error': 'None', 'empty': 'False', 'partial_parse': 'True', 'no_print': 'None', 'target_path': 'None', 'fail_fast': 'False', 'debug': 'False', 'printer_width': '80'}
+[0m23:13:50.708108 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/armjorge/Documents/Repos/sales_government_data_product/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:13:50.708401 [debug] [MainThread]: Resource report: {"command_name": "snapshot", "command_success": false, "command_wall_clock_time": 0.04426142, "process_in_blocks": "0", "process_kernel_time": 0.100707, "process_mem_max_rss": "119537664", "process_out_blocks": "0", "process_user_time": 0.515761}
+[0m23:13:50.708614 [debug] [MainThread]: Command `dbt snapshot` failed at 23:13:50.708569 after 0.04 seconds
+[0m23:13:50.708746 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109ec8b00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109e895b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109e6ebe0>]}
+[0m23:13:50.708863 [debug] [MainThread]: Flushing usage events
+[0m23:13:51.179200 [debug] [MainThread]: An error was encountered while trying to flush usage events
